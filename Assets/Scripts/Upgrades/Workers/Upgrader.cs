@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-public class UpgradeManager : MonoBehaviour
+public class Upgrader : MonoBehaviour
 {
-    public static UpgradeManager Instance { get; private set; }
+    public static Upgrader Instance { get; private set; }
 
     public const int MaxUpgrades = 14;
 
