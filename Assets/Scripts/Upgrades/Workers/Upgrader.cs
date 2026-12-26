@@ -34,15 +34,28 @@ public class Upgrader : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
+
     public List<UpgradeData> GetFirstChoice()
     {
-        return allUpgrades
+        List<UpgradeData> available = allUpgrades
             .Where(upgrade =>
                 upgrade != null &&
                 upgrade.rarity == UpgradeRarity.Common &&
                 CanAddUpgrade(upgrade, out _))
             .ToList();
+
+        for (int i = available.Count - 1; i > 0; i--)
+        {
+            int randomIndex = Random.Range(0, i + 1);
+
+            UpgradeData temp = available[i];
+            available[i] = available[randomIndex];
+            available[randomIndex] = temp;
+        }
+
+        return available.Take(15).ToList();
     }
+
 
     public List<UpgradeData> GetNextChoices()
     {

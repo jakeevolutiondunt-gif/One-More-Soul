@@ -29,6 +29,7 @@ public class UpgradeCardUI : MonoBehaviour
         onSelected = selectionCallback;
 
         iconImage.sprite = upgrade.icon;
+        iconImage.preserveAspect = true;
         iconImage.enabled = upgrade.icon != null;
 
         upgradeNameText.text = upgrade.upgradeName;

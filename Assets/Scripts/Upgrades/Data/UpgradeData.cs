@@ -1,5 +1,8 @@
 using UnityEngine;
 
+
+using UnityEngine;
+
 [CreateAssetMenu(
     fileName = "NewUpgrade",
     menuName = "Roguelike/Upgrade"
@@ -21,4 +24,8 @@ public class UpgradeData : ScriptableObject
 
     [Header("Icon")]
     public Sprite icon;
+
+    [Header("Roll Effects")]
+    public float rollDistanceBonus;
+    public float rollCooldownReduction;
 }
