@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f428a0db7d015f468b9daeb34f6b69c, type: 3}
+  m_Name: HeroBody
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeId: HeroBody
+  upgradeName: "\u0422\u0435\u043B\u043E \u0433\u0435\u0440\u043E\u044F"
+  description: "+4 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F
+    \u0432 \u0441\u0435\u043A, \u0443\u043C\u0435\u043D\u044C\u0448\u0430\u0435\u0442
+    \u0432\u0435\u0441\u044C \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u043C\u044B\u0439
+    \u0443\u0440\u043E\u043D \u043D\u0430 2, \u0443\u043C\u0435\u043D\u044C\u0448\u0430\u0435\u0442
+    \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C \u043F\u0435\u0440\u0435\u0434\u0432\u0438\u0436\u0435\u043D\u0438\u044F
+    \u043D\u0430 10%, +50 \u0445\u043F"
+  category: 4
+  rarity: 2
+  prerequisites:
+  - {fileID: 11400000, guid: 7ea478aeb1c05834782440689eabf2bc, type: 2}
+  - {fileID: 11400000, guid: a0638cf3a13327f45ba23d8324923d77, type: 2}
+  icon: {fileID: 21300000, guid: ea0df1847028cba4e9c026ecce4410d0, type: 3}

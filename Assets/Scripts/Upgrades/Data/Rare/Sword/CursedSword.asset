@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f428a0db7d015f468b9daeb34f6b69c, type: 3}
+  m_Name: CursedSword
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeId: CursedSword
+  upgradeName: "\u041F\u0440\u043E\u043A\u043B\u044F\u0442\u044B\u0439 \u043C\u0435\u0447"
+  description: "\u0423\u0440\u043E\u043D +4, +5% \u043D\u0430\u043D\u0435\u0441\u0451\u043D\u043D\u043E\u0433\u043E
+    \u0443\u0440\u043E\u043D\u0430 \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442
+    \u0445\u043F "
+  category: 0
+  rarity: 1
+  prerequisites:
+  - {fileID: 11400000, guid: b1f4e2ea7ad9c86478f95546b0711918, type: 2}
+  - {fileID: 11400000, guid: c886194c28bd7db4292245f31d017307, type: 2}
+  icon: {fileID: 21300000, guid: 89c20af5578c6c54eba466375db3f2a7, type: 3}
